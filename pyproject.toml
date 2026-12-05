@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "khodroyab"
+version = "0.1.0"
+description = "Persian Telegram bot for browsing Bama car listings"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "psycopg[binary]>=3.1,<4",
+    "requests>=2.32.4,<3",
+]
+
+[project.scripts]
+khodroyab = "khodroyab.bot:main"
+khodroyab-sync = "khodroyab.sync:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.package-data]
+khodroyab = ["assets/*.jpg"]

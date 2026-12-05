@@ -1,0 +1,22 @@
+# Python and packaging
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Local secrets, database exports and logs
+.env
+.env.*
+!.env.example
+*.password
+*.log
+*.log.*
+*.dump
+/cars.json
+/urls.txt
+/BamaScrapyRuntime/
